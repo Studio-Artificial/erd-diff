@@ -14,6 +14,8 @@ Edit your database diagram in VS Code, keep it in git as a single JSON file, and
 
 ## Getting started
 
+Requires VS Code 1.133 or later.
+
 **Try the sample:** open the Command Palette and run **ERD Diff: Open Sample**.
 
 **Start your own diagram:**
@@ -71,7 +73,7 @@ An import replaces the whole diagram. If the file already has tables, you see wh
 
 The current database is shown at the top right. Click it to choose another one. A dialog lists what will be lost or changed, and nothing happens until you confirm.
 
-![Choosing PostgreSQL, TimescaleDB or MariaDB](images/screenshots/switch-dbms.png)
+![Switching from PostgreSQL to MariaDB, with a list of what will change](images/screenshots/switch-dbms.png)
 
 | Database | Status | Database-specific features kept in the file |
 |---|---|---|
@@ -86,7 +88,7 @@ The current database is shown at the top right. Click it to choose another one. 
 - **Not supported:** views, functions, triggers and stored procedures. The importer skips them.
 - **Not editable on the canvas:** primary keys, indexes, constraints, `ON DELETE` rules and removing a relation. Change these in the JSON or by importing SQL.
 - **PostgreSQL ↔ MariaDB:** there is no `ALTER` path between them, so the migration contains the full new schema. Move the data separately.
-- **Language:** the interface is in English or Korean, depending on your system. Some messages, including database switch details, import warnings and SQL comments, are only in Korean for now.
+- **Language:** the interface is in English or Korean, depending on your system.
 
 **To edit the JSON as text,** right-click the editor tab and choose **Reopen Editor With… → Text Editor**.
 

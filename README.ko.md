@@ -14,6 +14,8 @@ VS Code에서 ERD를 편집하고, JSON 파일 하나로 git에 보관하고, �
 
 ## 시작하기
 
+VS Code 1.133 이상이 필요합니다.
+
 **샘플 열기:** 명령 팔레트에서 **ERD Diff: Open Sample**을 실행합니다.
 
 **새 ERD 만들기:**
@@ -71,7 +73,7 @@ diff 화면의 **SQL** 메뉴에서 마이그레이션을 고릅니다.
 
 현재 DBMS는 우측 위에 표시됩니다. 눌러서 다른 DBMS를 고르면 사라지거나 바뀌는 내용을 보여주고, 확인을 눌러야 바뀝니다.
 
-![PostgreSQL, TimescaleDB, MariaDB 선택 메뉴](images/screenshots/switch-dbms.png)
+![PostgreSQL에서 MariaDB로 바꿀 때 달라지는 내용을 보여주는 창](images/screenshots/switch-dbms.png)
 
 | DBMS | 상태 | 파일에 보존되는 전용 기능 |
 |---|---|---|
