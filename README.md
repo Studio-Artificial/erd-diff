@@ -16,15 +16,16 @@ Edit your database diagram in VS Code, keep it in git as a single JSON file, and
 
 Requires VS Code 1.133 or later.
 
-**Try the sample:** open the Command Palette and run **ERD Diff: Open Sample**.
+**Try the sample:** open the Command Palette and run **ERD Diff: Open Sample**. With no folder open, the Explorer also shows buttons to create an ERD, open one, or open the sample.
 
 **Start your own diagram:**
 
-1. Create an empty file with the `.erdjson` extension, such as `schema.erdjson`, and open it.
-2. Add tables in one of two ways:
-   - Right-click the canvas and choose **Create Table**.
+1. Right-click a folder in the Explorer, choose **New ERD**, and type a name. You can also run **ERD Diff: New ERD** from the Command Palette or choose **File > New File... > New ERD**. These create the file in the open folder, or ask where to save it when no folder is open. Creating an empty `.erdjson` file yourself works too.
+2. Click your database on the canvas: PostgreSQL, TimescaleDB or MariaDB.
+3. Add tables in one of two ways:
+   - Click **Create Table** on the empty canvas, or right-click the canvas and choose it.
    - Choose **SQL → Import from SQL…** and paste your existing `CREATE TABLE` statements.
-3. Save the file and commit it to git.
+4. Save the file and commit it to git.
 
 ## Editing the diagram
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.0
+
+- Create an ERD with the new **New ERD** command. It is in the Command Palette, in **File > New File...**, and in the menu when you right-click a folder in the Explorer.
+- Choose the database when you create an ERD. New ERDs no longer start as PostgreSQL without asking.
+- Open an existing file with the new **Open ERD File** command.
+- When no folder is open, the Explorer shows buttons to create an ERD, open one, or open the sample.
+- An empty ERD shows buttons to create a table or import SQL.
+- Command names are available in English and Korean.
+
 ## 0.6.0
 
 First public release.
